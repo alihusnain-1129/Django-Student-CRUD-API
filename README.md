@@ -236,14 +236,14 @@ POST /students/api/students/
 
 ### Get Single Student
 
-GET /students/api/students/id/
+GET /students/api/students/<id>/
 
 
 ### Update Student
 
-PUT /students/api/students/id/
+PUT /students/api/students/<id>/
 
 
 ### Delete Student
 
-DELETE /students/api/students/id/
+DELETE /students/api/students/<id>/
